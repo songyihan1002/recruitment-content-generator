@@ -1,0 +1,10 @@
+{
+  "name": "recruitment-content-generator",
+  "version": "0.0.1",
+  "description": "직무·타겟·채널을 입력하면 이수 톤앤매너 기반 채용 콘텐츠 초안을 자동으로 생성하는 Claude Code 플러그인",
+  "author": {
+    "name": "songyi"
+  },
+  "license": "MIT",
+  "keywords": ["recruitment", "content", "hr", "채용", "콘텐츠", "이수"]
+}

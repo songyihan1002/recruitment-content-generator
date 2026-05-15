@@ -1,0 +1,5 @@
+tools:
+  - name: web_search
+    description: "웹에서 경쟁사 채용 콘텐츠 검색 및 수집"
+    input: { 검색 키워드 }
+    output: { 검색 결과 목록, URL, 콘텐츠 요약 }

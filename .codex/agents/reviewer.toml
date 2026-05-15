@@ -1,0 +1,7 @@
+# AUTO-GENERATED STUB — SSOT: agents/reviewer/
+name = "recruitment-content-generator:reviewer:reviewer"
+description = "채용 콘텐츠 초안 품질 검수 전문가 — 톤앤매너 준수·채널 적합성·표현 품질을 검토하고 승인/수정 의견 제공"
+model = "gpt-5.4"
+agent_md = "agents/reviewer/AGENT.md"
+agentcard = "agents/reviewer/agentcard.yaml"
+tools = "agents/reviewer/tools.yaml"

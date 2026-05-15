@@ -1,0 +1,6 @@
+# WebSearch, Read는 Claude Code 빌트인 — 별도 설치 불필요
+# 등록할 외부 도구 없음
+
+mcp_servers: []
+lsp_servers: []
+custom_tools: []

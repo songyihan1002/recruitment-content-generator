@@ -1,0 +1,7 @@
+# AUTO-GENERATED STUB — SSOT: agents/researcher/
+name = "recruitment-content-generator:researcher:researcher"
+description = "경쟁사 채용 콘텐츠 수집·요약 전문가 — WebSearch로 채용 공고·SNS·블로그 콘텐츠를 수집하고 요약하여 writer에 참고 자료를 제공함"
+model = "gpt-5.4"
+agent_md = "agents/researcher/AGENT.md"
+agentcard = "agents/researcher/agentcard.yaml"
+tools = "agents/researcher/tools.yaml"

@@ -1,0 +1,5 @@
+tools:
+  - name: file_read
+    description: "톤앤매너 가이드 파일 로드"
+    input: { 파일 경로 }
+    output: { 파일 내용 }
